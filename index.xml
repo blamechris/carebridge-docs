@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>CareBridge Documentation</title>
+      <link>https://www.blamechris.com/carebridge-docs</link>
+      <description>Last 10 notes on CareBridge Documentation</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>AI Oversight Layer</title>
+    <link>https://www.blamechris.com/carebridge-docs/architecture/ai-oversight</link>
+    <guid>https://www.blamechris.com/carebridge-docs/architecture/ai-oversight</guid>
+    <description><![CDATA[ The ai-oversight service is CareBridge’s core safety layer — the component that catches cross-specialty clinical gaps that individual specialists miss. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>Architecture Overview</title>
+    <link>https://www.blamechris.com/carebridge-docs/architecture/overview</link>
+    <guid>https://www.blamechris.com/carebridge-docs/architecture/overview</guid>
+    <description><![CDATA[ CareBridge is a TypeScript fullstack monorepo. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>Compliance and Safety</title>
+    <link>https://www.blamechris.com/carebridge-docs/compliance/compliance-and-safety</link>
+    <guid>https://www.blamechris.com/carebridge-docs/compliance/compliance-and-safety</guid>
+    <description><![CDATA[ CareBridge handles Protected Health Information (PHI) and surfaces AI-driven clinical flags, so compliance is a first-class concern rather than an afterthought. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>Design Decisions</title>
+    <link>https://www.blamechris.com/carebridge-docs/decisions/design-decisions</link>
+    <guid>https://www.blamechris.com/carebridge-docs/decisions/design-decisions</guid>
+    <description><![CDATA[ The architectural choices that shape CareBridge, and why each was made. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>Clinical Domain Model</title>
+    <link>https://www.blamechris.com/carebridge-docs/domain/clinical-model</link>
+    <guid>https://www.blamechris.com/carebridge-docs/domain/clinical-model</guid>
+    <description><![CDATA[ CareBridge models a cross-specialty clinic: patients, their charts, the care teams around them, and the clinical flags the AI oversight layer raises. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>Developer Guide</title>
+    <link>https://www.blamechris.com/carebridge-docs/guide/developer-guide</link>
+    <guid>https://www.blamechris.com/carebridge-docs/guide/developer-guide</guid>
+    <description><![CDATA[ How to set up, run, and extend CareBridge. The authoritative reference is the README; this page is the working summary. ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item><item>
+    <title>CareBridge Documentation</title>
+    <link>https://www.blamechris.com/carebridge-docs/</link>
+    <guid>https://www.blamechris.com/carebridge-docs/</guid>
+    <description><![CDATA[ CareBridge is a modern healthcare platform built to replace legacy patient-record systems, distinguished by an AI oversight layer that proactively detects cross-specialty clinical gaps — the dangerous patterns that individual specialists, each focused on their own slice of a patient’s care, routinel... ]]></description>
+    <pubDate>Sat, 06 Jun 2026 05:41:36 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
